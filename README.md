@@ -29,7 +29,7 @@ Both entry frames index the 7 main web journeys: Discover, Applications, Booking
 
 ## Files in `12-16 Final Version/`
 
-- `ROSE PULSE — 62 States Interactive Prototype(Final Version) -12-15.fig` - Full editable Figma source file (312 desktop frames, 313 mobile frames, 7 component families, 5 event photos, 9 variable collections, and November archive canvases).
+- `ROSE PULSE — 62 States Interactive Prototype(Final Version) -12-16.fig` - Full editable Figma source file (312 desktop frames, 313 mobile frames, 7 component families, 5 event photos, 9 variable collections, and November archive canvases).
 - `KV6014_GP6_ROSE_PULSE_Final_Design_Handover_FirstPerson_20261216.pdf` - Final UI/UX handover report (PDF version for direct preview on GitHub).
 - `KV6014_GP6_ROSE_PULSE_Final_Design_Handover_FirstPerson_20261216.docx` - Editable Word version of the same final handover report.
 - `rose-design-tokens-final-66c9261-20261216.css` - Final CSS design tokens exported from my updated Figma variables.
