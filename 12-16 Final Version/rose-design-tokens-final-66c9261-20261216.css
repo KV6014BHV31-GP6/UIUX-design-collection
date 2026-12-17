@@ -1,0 +1,38 @@
+/* ==========================================================================
+   ROSE · PULSE — Final Synced Design Tokens (KV6014 Group 6)
+   Source of Truth: Figma "ROSE · Design foundations" & dev_demo (commit 66c9261)
+   Exported / Verified: 2026-12-16
+   ========================================================================== */
+
+:root {
+  /* Brand & Navigation Surfaces */
+  --rp-forest: #153B30;
+  --rp-green: #347B62;
+  --rp-gold: #EDD8B2;
+  --rp-cream: #F7FAF8;
+  --rp-surface: #FFFFFF;
+
+  /* Typography & Borders */
+  --rp-ink: #243730;
+  --rp-muted: #56685E;
+  --rp-line: #DCE7DF;
+  --rp-soft: #E7F2EB;
+
+  /* Semantic Status Colors */
+  --rp-error: #A63022;
+  --rp-error-bg: #FFF2ED;
+  --rp-pending: #805410;
+  --rp-pending-bg: #FFF5DD;
+  --rp-info: #235A80;
+  --rp-info-bg: #EDF5FA;
+
+  /* Spacing Scale */
+  --rp-space-8: 8px;
+  --rp-space-12: 12px;
+  --rp-space-16: 16px;
+  --rp-space-24: 24px;
+
+  /* Border Radius Scale */
+  --rp-radius-8: 8px;
+  --rp-radius-16: 16px;
+}
